@@ -1,0 +1,11 @@
+# Core research and reporting; lower bounds, not a reproducible lockfile.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+pyyaml>=6.0
+pyarrow>=12.0
+matplotlib>=3.7
+# MT5 acquisition requires Windows and an installed terminal.
+MetaTrader5>=5.0.45; sys_platform == "win32"
+# Optional modelling accelerators are separated into requirements-models.txt.

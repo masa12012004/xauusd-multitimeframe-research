@@ -1,0 +1,166 @@
+# =====================================================================
+# XAUUSD Multi-Timeframe Quantitative Trading System
+# config.yaml  —  SINGLE SOURCE OF TRUTH
+# No magic numbers in code. Phase 6 sensitivity analysis perturbs these.
+# =====================================================================
+
+symbol: XAUUSD
+symbol_candidates: [XAUUSD, XAUUSD.r, XAUUSD., XAUUSDm, GOLD, GOLD.r, "XAU/USD", XAUUSDpro, XAUUSD_i]
+timezone: UTC
+
+# --- Data window (user requirement: 5-6 years, not more) -------------
+data:
+  years_back: 6
+  # ticks used only for cost model (spread) on recent window
+  tick_months_back: 12
+  raw_dir:   results_phase0/raw
+  clean_dir: results_phase0/clean
+
+# --- Timeframes ------------------------------------------------------
+# role:  regime | structure | execution | support
+# models: complexity levels permitted (see STRATEGY.md ladder)
+timeframes:
+  D1:  {role: regime,    models: [L1, L2],         min_bars: 1200}
+  H4:  {role: regime,    models: [L1, L2],         min_bars: 6000}
+  H1:  {role: structure, models: [L2, L3],         min_bars: 25000}
+  M30: {role: structure, models: [L2, L3],         min_bars: 45000}
+  M15: {role: execution, models: [L3, L4],         min_bars: 90000}
+  M5:  {role: execution, models: [L3, L4], status: provisional, min_bars: 250000}
+  M1:  {role: support,   models: [],      status: no_signal,    min_bars: 1000000}  # see §0.5
+
+# --- §0.5 viability screen -------------------------------------------
+viability:
+  min_edge_to_cost_ratio: 2.0        # below this a TF is not signal-generating
+  m5_max_spread_cents: 20.0          # if measured spread > this, drop M5
+
+# --- Labeling (triple barrier) ---------------------------------------
+labeling:
+  method: triple_barrier
+  k_upper: 2.0
+  k_lower: 1.5
+  horizon_bars: {D1: 5, H4: 12, H1: 24, M30: 32, M15: 48, M5: 60}
+  event_sampling: cusum
+  cusum_threshold_sigma: 1.0
+  min_ret_for_label: 0.0
+
+# --- Cross-validation ------------------------------------------------
+cv:
+  method: combinatorial_purged
+  n_groups: 8
+  n_test_groups: 2
+  embargo_pct: 0.02
+
+# --- Backtest capital & chronological splits -------------------------
+# Train / test / validation are CONTIGUOUS and in time order. Each is
+# backtested independently starting from the SAME initial capital, so the
+# three results are directly comparable and a good train result cannot
+# flatter the later segments through compounding.
+#   train      : parameters may be fitted here
+#   test       : model/threshold selection is scored here
+#   validation : untouched final holdout — the number that decides deployment
+backtest:
+  initial_capital: 5000.0
+  splits: {train: 0.50, test: 0.30, validation: 0.20}
+  embargo_bars: 50          # dropped between segments to kill label spillover
+
+# --- Hyperparameter search (§6.3: nested, budget logged for DSR) ------
+# The search runs INSIDE the training window only; the test/validation
+# segments are never touched during selection. EVERY trial increments the
+# global trial ledger, which raises the Deflated Sharpe bar — that is the
+# honest price of searching, and it is why the budget is deliberately small.
+tuning:
+  enabled: true
+  n_trials: 24
+  seed: 0
+  # Tuning RANKS configurations; it does not produce the final number, so a
+  # cheaper inner CV and an event cap are statistically fine and keep the
+  # search from running for hours on M5/M15.
+  inner_folds: 4
+  max_events: 6000
+  # label geometry matters far more than GBM knobs here: a horizon that does
+  # not match the signal's natural holding period destroys the edge before
+  # any model sees it.
+  space:
+    horizon_mult: [0.5, 1.0, 2.0, 4.0]     # multiplies labeling.horizon_bars
+    k_upper: [1.0, 1.5, 2.0, 2.5, 3.0]
+    k_lower: [1.0, 1.5, 2.0]
+    max_depth: [3, 4, 5, 6]
+    learning_rate: [0.02, 0.05, 0.1]
+    min_samples: [20, 50, 100]
+
+# --- Fractional differentiation --------------------------------------
+fracdiff:
+  d_grid: [0.1, 0.2, 0.3, 0.35, 0.4, 0.45, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+  threshold: 1.0e-4
+  adf_pvalue: 0.05
+
+# --- Feature selection -----------------------------------------------
+features:
+  max_corr: 0.95
+  target_min: 40
+  target_max: 80
+  single_feature_auc_leak: 0.65
+
+# --- Regime layer ----------------------------------------------------
+regime:
+  hmm_states: 4
+  min_regime_duration_bars: 5
+  kruskal_pvalue: 0.01
+
+# --- Risk / sizing ---------------------------------------------------
+risk:
+  vol_target_annual: 0.11
+  kelly_fraction: 0.25
+  max_drawdown_limit: 0.12
+  daily_loss_limit: 0.025
+  dd_governor: {0.04: 0.75, 0.07: 0.50, 0.09: 0.25, 0.12: 0.00}
+  event_blackout_minutes: 30
+  cvar_alpha: 0.975
+  max_position_mult_of_median: 3.0
+
+# --- Trade lifecycle -------------------------------------------------
+lifecycle:
+  entry_delay_bars: 1
+  limit_expiry_bars: 2
+  stop_min_mult_of_spread: 2.0
+  partial_exit_at_R: 1.0
+  partial_exit_fraction: 0.5
+  chandelier_atr_mult: 3.0
+  chandelier_atr_window: 22
+  scaling_in: false
+  flatten_before_rollover_below_tf: [M1, M5, M15, M30, H1]
+
+# --- Gates -----------------------------------------------------------
+gates:
+  # Coverage excludes weekends + the daily maintenance break; the remaining
+  # shortfall is market holidays (legitimately absent), so 0.96 is the
+  # realistic bar for retail gold — 0.995 is unachievable in practice.
+  # Gaps are judged as a FRACTION of bars, not by the single worst gap: a
+  # handful of odd gaps in 2.1M M1 bars is normal broker behaviour.
+  phase0:
+    min_coverage_h1_plus: 0.96
+    max_unexplained_gap_frac: 0.005      # 0.5% of bars
+    max_cross_tf_mismatch: 0.001
+  phase1: {max_leak_failures: 0, max_single_feature_auc: 0.65}
+  phase2: {kruskal_pvalue: 0.01, min_regime_duration_bars: 5}
+  phase3: {min_qlike_improvement: 0.10, require_positive_baseline: true}
+  # min_trades: a Sharpe computed on a handful of trades is noise. Without
+  # this floor, ~8 lucky trades can produce Sharpe 2.6 / DSR 0.95 and pass.
+  # Deflated Sharpe cannot rescue you at tiny n — PSR has no power there.
+  phase4: {min_deflated_sharpe: 0.80, max_pbo: 0.35, max_ece: 0.05, min_trades: 30}
+  phase5: {max_dd_all_paths: 0.12, max_daily_loss: 0.025}
+  phase6: {min_deflated_sharpe: 1.00, max_dd_p95: 0.15, min_calmar: 0.80,
+           max_cost_pct: 0.40, min_trades: 30}
+
+# --- Reproducibility -------------------------------------------------
+repro:
+  seeds: [0, 1, 2, 3, 4]
+  trial_ledger: config/trial_ledger.json
+
+# --- Sessions (UTC hours) --------------------------------------------
+sessions:
+  sydney:     [21, 5]
+  tokyo:      [0, 8]
+  london:     [7, 16]
+  ny_overlap: [12, 16]
+  ny_late:    [16, 21]

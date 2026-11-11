@@ -1,0 +1,27 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*session*.json
+*credentials*.json
+# Runtime files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+logs/
+results_phase*/
+config/trial_ledger.json
+config/events.csv
+# Acquired data and generated models
+*.parquet
+*.pkl
+*.pickle
+*.csv
+*.xlsx
+*.pt
+*.pth
+*.joblib
+*.log
