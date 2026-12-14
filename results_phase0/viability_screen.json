@@ -1,0 +1,64 @@
+{
+  "round_trip_cost_cents": 14.0,
+  "min_ratio": 2.0,
+  "measured_spread_cents": 8.0,
+  "timeframes": {
+    "D1": {
+      "present": true,
+      "role": "regime",
+      "median_bar_range_cents": 2880.5,
+      "edge_to_cost_ratio": 205.75,
+      "verdict": "VIABLE"
+    },
+    "H4": {
+      "present": true,
+      "role": "regime",
+      "median_bar_range_cents": 1053.0,
+      "edge_to_cost_ratio": 75.214,
+      "verdict": "VIABLE"
+    },
+    "H1": {
+      "present": true,
+      "role": "structure",
+      "median_bar_range_cents": 497.0,
+      "edge_to_cost_ratio": 35.5,
+      "verdict": "VIABLE"
+    },
+    "M30": {
+      "present": true,
+      "role": "structure",
+      "median_bar_range_cents": 346.0,
+      "edge_to_cost_ratio": 24.714,
+      "verdict": "VIABLE"
+    },
+    "M15": {
+      "present": true,
+      "role": "execution",
+      "median_bar_range_cents": 242.0,
+      "edge_to_cost_ratio": 17.286,
+      "verdict": "VIABLE"
+    },
+    "M5": {
+      "present": true,
+      "role": "execution",
+      "median_bar_range_cents": 136.0,
+      "edge_to_cost_ratio": 9.714,
+      "verdict": "VIABLE"
+    },
+    "M1": {
+      "present": true,
+      "role": "support",
+      "median_bar_range_cents": 56.0,
+      "edge_to_cost_ratio": 4.0,
+      "verdict": "SUPPORT_ONLY"
+    }
+  },
+  "signal_timeframes": [
+    "D1",
+    "H4",
+    "H1",
+    "M30",
+    "M15",
+    "M5"
+  ]
+}

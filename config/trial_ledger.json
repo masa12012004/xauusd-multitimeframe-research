@@ -1,0 +1,869 @@
+{
+  "total": 144,
+  "history": [
+    {
+      "ts": "2026-08-21T18:04:47.385029+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta D1",
+      "cum": 1
+    },
+    {
+      "ts": "2026-08-21T18:04:55.832154+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H4",
+      "cum": 2
+    },
+    {
+      "ts": "2026-08-21T18:05:22.151636+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H1",
+      "cum": 3
+    },
+    {
+      "ts": "2026-08-21T18:06:16.400252+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M30",
+      "cum": 4
+    },
+    {
+      "ts": "2026-08-21T18:07:55.658585+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M15",
+      "cum": 5
+    },
+    {
+      "ts": "2026-08-21T18:11:45.083672+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M5",
+      "cum": 6
+    },
+    {
+      "ts": "2026-08-21T19:43:31.256120+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta D1",
+      "cum": 7
+    },
+    {
+      "ts": "2026-08-21T19:43:39.980449+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H4",
+      "cum": 8
+    },
+    {
+      "ts": "2026-08-21T19:44:05.734079+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H1",
+      "cum": 9
+    },
+    {
+      "ts": "2026-08-21T19:44:59.785441+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M30",
+      "cum": 10
+    },
+    {
+      "ts": "2026-08-21T19:46:53.564345+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M15",
+      "cum": 11
+    },
+    {
+      "ts": "2026-08-21T19:50:57.710629+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M5",
+      "cum": 12
+    },
+    {
+      "ts": "2026-08-22T05:39:17.794530+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta D1",
+      "cum": 13
+    },
+    {
+      "ts": "2026-08-22T05:39:25.775540+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H4",
+      "cum": 14
+    },
+    {
+      "ts": "2026-08-22T05:39:51.203137+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H1",
+      "cum": 15
+    },
+    {
+      "ts": "2026-08-22T05:40:43.585444+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M30",
+      "cum": 16
+    },
+    {
+      "ts": "2026-08-22T05:42:19.608191+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M15",
+      "cum": 17
+    },
+    {
+      "ts": "2026-08-22T05:46:22.806189+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M5",
+      "cum": 18
+    },
+    {
+      "ts": "2026-08-22T07:04:17.966903+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial0",
+      "cum": 19
+    },
+    {
+      "ts": "2026-08-22T07:04:18.184658+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial1",
+      "cum": 20
+    },
+    {
+      "ts": "2026-08-22T07:04:18.491309+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial2",
+      "cum": 21
+    },
+    {
+      "ts": "2026-08-22T07:04:18.831572+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial3",
+      "cum": 22
+    },
+    {
+      "ts": "2026-08-22T07:04:19.029712+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial4",
+      "cum": 23
+    },
+    {
+      "ts": "2026-08-22T07:04:19.296189+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial5",
+      "cum": 24
+    },
+    {
+      "ts": "2026-08-22T07:04:19.643340+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial6",
+      "cum": 25
+    },
+    {
+      "ts": "2026-08-22T07:04:19.952254+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial7",
+      "cum": 26
+    },
+    {
+      "ts": "2026-08-22T07:04:20.170491+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial8",
+      "cum": 27
+    },
+    {
+      "ts": "2026-08-22T07:04:20.446214+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial9",
+      "cum": 28
+    },
+    {
+      "ts": "2026-08-22T07:04:20.767704+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial10",
+      "cum": 29
+    },
+    {
+      "ts": "2026-08-22T07:04:21.090093+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial11",
+      "cum": 30
+    },
+    {
+      "ts": "2026-08-22T07:04:21.302687+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial12",
+      "cum": 31
+    },
+    {
+      "ts": "2026-08-22T07:04:21.644025+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial13",
+      "cum": 32
+    },
+    {
+      "ts": "2026-08-22T07:04:21.893245+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial14",
+      "cum": 33
+    },
+    {
+      "ts": "2026-08-22T07:04:22.192545+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial15",
+      "cum": 34
+    },
+    {
+      "ts": "2026-08-22T07:04:22.380647+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial16",
+      "cum": 35
+    },
+    {
+      "ts": "2026-08-22T07:04:22.718435+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial17",
+      "cum": 36
+    },
+    {
+      "ts": "2026-08-22T07:04:22.995147+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial18",
+      "cum": 37
+    },
+    {
+      "ts": "2026-08-22T07:04:23.336784+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial19",
+      "cum": 38
+    },
+    {
+      "ts": "2026-08-22T07:04:23.727650+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial20",
+      "cum": 39
+    },
+    {
+      "ts": "2026-08-22T07:04:23.930657+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial21",
+      "cum": 40
+    },
+    {
+      "ts": "2026-08-22T07:04:24.239601+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial22",
+      "cum": 41
+    },
+    {
+      "ts": "2026-08-22T07:04:24.492114+00:00",
+      "n": 1,
+      "reason": "phase4 tuning D1 trial23",
+      "cum": 42
+    },
+    {
+      "ts": "2026-08-22T07:04:26.643230+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial0",
+      "cum": 43
+    },
+    {
+      "ts": "2026-08-22T07:04:28.626902+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial1",
+      "cum": 44
+    },
+    {
+      "ts": "2026-08-22T07:04:30.714229+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial2",
+      "cum": 45
+    },
+    {
+      "ts": "2026-08-22T07:04:33.612497+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial3",
+      "cum": 46
+    },
+    {
+      "ts": "2026-08-22T07:04:35.360466+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial4",
+      "cum": 47
+    },
+    {
+      "ts": "2026-08-22T07:04:37.701434+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial5",
+      "cum": 48
+    },
+    {
+      "ts": "2026-08-22T07:04:39.917667+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial6",
+      "cum": 49
+    },
+    {
+      "ts": "2026-08-22T07:04:42.016098+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial7",
+      "cum": 50
+    },
+    {
+      "ts": "2026-08-22T07:04:43.927109+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial8",
+      "cum": 51
+    },
+    {
+      "ts": "2026-08-22T07:04:46.159971+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial9",
+      "cum": 52
+    },
+    {
+      "ts": "2026-08-22T07:04:48.262626+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial10",
+      "cum": 53
+    },
+    {
+      "ts": "2026-08-22T07:04:50.613068+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial11",
+      "cum": 54
+    },
+    {
+      "ts": "2026-08-22T07:04:52.661931+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial12",
+      "cum": 55
+    },
+    {
+      "ts": "2026-08-22T07:04:55.111211+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial13",
+      "cum": 56
+    },
+    {
+      "ts": "2026-08-22T07:04:57.220758+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial14",
+      "cum": 57
+    },
+    {
+      "ts": "2026-08-22T07:04:58.992727+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial15",
+      "cum": 58
+    },
+    {
+      "ts": "2026-08-22T07:05:01.017808+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial16",
+      "cum": 59
+    },
+    {
+      "ts": "2026-08-22T07:05:03.847562+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial17",
+      "cum": 60
+    },
+    {
+      "ts": "2026-08-22T07:05:05.722103+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial18",
+      "cum": 61
+    },
+    {
+      "ts": "2026-08-22T07:05:07.631122+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial19",
+      "cum": 62
+    },
+    {
+      "ts": "2026-08-22T07:05:09.522742+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial20",
+      "cum": 63
+    },
+    {
+      "ts": "2026-08-22T07:05:11.449745+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial21",
+      "cum": 64
+    },
+    {
+      "ts": "2026-08-22T07:05:13.811873+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial22",
+      "cum": 65
+    },
+    {
+      "ts": "2026-08-22T07:05:15.795354+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H4 trial23",
+      "cum": 66
+    },
+    {
+      "ts": "2026-08-22T07:05:22.221282+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial0",
+      "cum": 67
+    },
+    {
+      "ts": "2026-08-22T07:05:28.792119+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial1",
+      "cum": 68
+    },
+    {
+      "ts": "2026-08-22T07:05:35.321868+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial2",
+      "cum": 69
+    },
+    {
+      "ts": "2026-08-22T07:05:43.071426+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial3",
+      "cum": 70
+    },
+    {
+      "ts": "2026-08-22T07:05:48.647074+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial4",
+      "cum": 71
+    },
+    {
+      "ts": "2026-08-22T07:05:55.646624+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial5",
+      "cum": 72
+    },
+    {
+      "ts": "2026-08-22T07:06:01.587446+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial6",
+      "cum": 73
+    },
+    {
+      "ts": "2026-08-22T07:06:07.863504+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial7",
+      "cum": 74
+    },
+    {
+      "ts": "2026-08-22T07:06:13.679620+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial8",
+      "cum": 75
+    },
+    {
+      "ts": "2026-08-22T07:06:20.210889+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial9",
+      "cum": 76
+    },
+    {
+      "ts": "2026-08-22T07:06:26.329190+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial10",
+      "cum": 77
+    },
+    {
+      "ts": "2026-08-22T07:06:33.024388+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial11",
+      "cum": 78
+    },
+    {
+      "ts": "2026-08-22T07:06:39.521182+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial12",
+      "cum": 79
+    },
+    {
+      "ts": "2026-08-22T07:06:46.053361+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial13",
+      "cum": 80
+    },
+    {
+      "ts": "2026-08-22T07:06:51.865923+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial14",
+      "cum": 81
+    },
+    {
+      "ts": "2026-08-22T07:06:57.261670+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial15",
+      "cum": 82
+    },
+    {
+      "ts": "2026-08-22T07:07:03.674501+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial16",
+      "cum": 83
+    },
+    {
+      "ts": "2026-08-22T07:07:10.917793+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial17",
+      "cum": 84
+    },
+    {
+      "ts": "2026-08-22T07:07:16.398832+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial18",
+      "cum": 85
+    },
+    {
+      "ts": "2026-08-22T07:07:21.823888+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial19",
+      "cum": 86
+    },
+    {
+      "ts": "2026-08-22T07:07:27.906299+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial20",
+      "cum": 87
+    },
+    {
+      "ts": "2026-08-22T07:07:36.989053+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial21",
+      "cum": 88
+    },
+    {
+      "ts": "2026-08-22T07:07:47.760563+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial22",
+      "cum": 89
+    },
+    {
+      "ts": "2026-08-22T07:07:56.857395+00:00",
+      "n": 1,
+      "reason": "phase4 tuning H1 trial23",
+      "cum": 90
+    },
+    {
+      "ts": "2026-08-22T07:08:15.089982+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial0",
+      "cum": 91
+    },
+    {
+      "ts": "2026-08-22T07:08:32.924502+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial1",
+      "cum": 92
+    },
+    {
+      "ts": "2026-08-22T07:08:50.436106+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial2",
+      "cum": 93
+    },
+    {
+      "ts": "2026-08-22T07:09:09.884206+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial3",
+      "cum": 94
+    },
+    {
+      "ts": "2026-08-22T07:09:26.156597+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial4",
+      "cum": 95
+    },
+    {
+      "ts": "2026-08-22T07:09:43.975828+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial5",
+      "cum": 96
+    },
+    {
+      "ts": "2026-08-22T07:10:00.882437+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial6",
+      "cum": 97
+    },
+    {
+      "ts": "2026-08-22T07:10:18.208623+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial7",
+      "cum": 98
+    },
+    {
+      "ts": "2026-08-22T07:10:34.945461+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial8",
+      "cum": 99
+    },
+    {
+      "ts": "2026-08-22T07:10:52.339008+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial9",
+      "cum": 100
+    },
+    {
+      "ts": "2026-08-22T07:11:09.086724+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial10",
+      "cum": 101
+    },
+    {
+      "ts": "2026-08-22T07:11:26.891450+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial11",
+      "cum": 102
+    },
+    {
+      "ts": "2026-08-22T07:11:45.172921+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial12",
+      "cum": 103
+    },
+    {
+      "ts": "2026-08-22T07:12:02.658011+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial13",
+      "cum": 104
+    },
+    {
+      "ts": "2026-08-22T07:12:19.287870+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial14",
+      "cum": 105
+    },
+    {
+      "ts": "2026-08-22T07:12:35.879803+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial15",
+      "cum": 106
+    },
+    {
+      "ts": "2026-08-22T07:12:53.033189+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial16",
+      "cum": 107
+    },
+    {
+      "ts": "2026-08-22T07:13:11.403177+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial17",
+      "cum": 108
+    },
+    {
+      "ts": "2026-08-22T07:13:27.062762+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial18",
+      "cum": 109
+    },
+    {
+      "ts": "2026-08-22T07:13:43.511561+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial19",
+      "cum": 110
+    },
+    {
+      "ts": "2026-08-22T07:13:59.568576+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial20",
+      "cum": 111
+    },
+    {
+      "ts": "2026-08-22T07:14:16.217253+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial21",
+      "cum": 112
+    },
+    {
+      "ts": "2026-08-22T07:14:35.162536+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial22",
+      "cum": 113
+    },
+    {
+      "ts": "2026-08-22T07:14:52.834659+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M15 trial23",
+      "cum": 114
+    },
+    {
+      "ts": "2026-08-22T07:15:38.301936+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial0",
+      "cum": 115
+    },
+    {
+      "ts": "2026-08-22T07:16:19.332564+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial1",
+      "cum": 116
+    },
+    {
+      "ts": "2026-08-22T07:17:01.870009+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial2",
+      "cum": 117
+    },
+    {
+      "ts": "2026-08-22T07:17:41.365230+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial3",
+      "cum": 118
+    },
+    {
+      "ts": "2026-08-22T07:18:11.128653+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial4",
+      "cum": 119
+    },
+    {
+      "ts": "2026-08-22T07:18:41.282834+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial5",
+      "cum": 120
+    },
+    {
+      "ts": "2026-08-22T07:19:10.457396+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial6",
+      "cum": 121
+    },
+    {
+      "ts": "2026-08-22T07:19:42.024059+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial7",
+      "cum": 122
+    },
+    {
+      "ts": "2026-08-22T07:20:11.300141+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial8",
+      "cum": 123
+    },
+    {
+      "ts": "2026-08-22T07:20:40.945077+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial9",
+      "cum": 124
+    },
+    {
+      "ts": "2026-08-22T07:21:10.434778+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial10",
+      "cum": 125
+    },
+    {
+      "ts": "2026-08-22T07:21:40.698673+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial11",
+      "cum": 126
+    },
+    {
+      "ts": "2026-08-22T07:22:11.315311+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial12",
+      "cum": 127
+    },
+    {
+      "ts": "2026-08-22T07:22:41.832872+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial13",
+      "cum": 128
+    },
+    {
+      "ts": "2026-08-22T07:23:11.230905+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial14",
+      "cum": 129
+    },
+    {
+      "ts": "2026-08-22T07:23:39.757920+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial15",
+      "cum": 130
+    },
+    {
+      "ts": "2026-08-22T07:24:09.551870+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial16",
+      "cum": 131
+    },
+    {
+      "ts": "2026-08-22T07:24:40.873468+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial17",
+      "cum": 132
+    },
+    {
+      "ts": "2026-08-22T07:25:09.254213+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial18",
+      "cum": 133
+    },
+    {
+      "ts": "2026-08-22T07:25:37.872509+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial19",
+      "cum": 134
+    },
+    {
+      "ts": "2026-08-22T07:26:06.355309+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial20",
+      "cum": 135
+    },
+    {
+      "ts": "2026-08-22T07:26:35.767390+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial21",
+      "cum": 136
+    },
+    {
+      "ts": "2026-08-22T07:27:06.554463+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial22",
+      "cum": 137
+    },
+    {
+      "ts": "2026-08-22T07:27:36.976073+00:00",
+      "n": 1,
+      "reason": "phase4 tuning M5 trial23",
+      "cum": 138
+    },
+    {
+      "ts": "2026-08-22T07:31:35.143671+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta D1",
+      "cum": 139
+    },
+    {
+      "ts": "2026-08-22T07:31:42.666801+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H4",
+      "cum": 140
+    },
+    {
+      "ts": "2026-08-22T07:32:04.566523+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta H1",
+      "cum": 141
+    },
+    {
+      "ts": "2026-08-22T07:32:59.583703+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M30",
+      "cum": 142
+    },
+    {
+      "ts": "2026-08-22T07:34:42.797874+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M15",
+      "cum": 143
+    },
+    {
+      "ts": "2026-08-22T07:38:57.609812+00:00",
+      "n": 1,
+      "reason": "phase4 GBM meta M5",
+      "cum": 144
+    }
+  ]
+}

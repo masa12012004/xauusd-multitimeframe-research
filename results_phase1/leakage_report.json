@@ -1,0 +1,110 @@
+{
+  "D1": {
+    "shift": {
+      "max_abs_diff": 0.0,
+      "failing_cols": [],
+      "pass": true
+    },
+    "perfect_predictor": {
+      "flagged": {
+        "atr_10": 0.654,
+        "parkinson_20": 0.682,
+        "gk_20": 0.693,
+        "rs_20": 0.697,
+        "yz_20": 0.689,
+        "atr_20": 0.686,
+        "natr_20": 0.67,
+        "rv_60": 0.664,
+        "bv_60": 0.683,
+        "parkinson_60": 0.674,
+        "gk_60": 0.673,
+        "rs_60": 0.667,
+        "yz_60": 0.673,
+        "atr_60": 0.664,
+        "natr_60": 0.66,
+        "acf_1": 0.677,
+        "acf_5": 0.671
+      },
+      "pass": false
+    },
+    "quarantined": [
+      "atr_10",
+      "parkinson_20",
+      "gk_20",
+      "rs_20",
+      "yz_20",
+      "atr_20",
+      "natr_20",
+      "rv_60",
+      "bv_60",
+      "parkinson_60",
+      "gk_60",
+      "rs_60",
+      "yz_60",
+      "atr_60",
+      "natr_60",
+      "acf_1",
+      "acf_5"
+    ]
+  },
+  "H4": {
+    "shift": {
+      "max_abs_diff": 0.0,
+      "failing_cols": [],
+      "pass": true
+    },
+    "perfect_predictor": {
+      "flagged": {},
+      "pass": true
+    },
+    "quarantined": []
+  },
+  "H1": {
+    "shift": {
+      "max_abs_diff": 0.0,
+      "failing_cols": [],
+      "pass": true
+    },
+    "perfect_predictor": {
+      "flagged": {},
+      "pass": true
+    },
+    "quarantined": []
+  },
+  "M30": {
+    "shift": {
+      "max_abs_diff": 0.0,
+      "failing_cols": [],
+      "pass": true
+    },
+    "perfect_predictor": {
+      "flagged": {},
+      "pass": true
+    },
+    "quarantined": []
+  },
+  "M15": {
+    "shift": {
+      "max_abs_diff": 0.0,
+      "failing_cols": [],
+      "pass": true
+    },
+    "perfect_predictor": {
+      "flagged": {},
+      "pass": true
+    },
+    "quarantined": []
+  },
+  "M5": {
+    "shift": {
+      "max_abs_diff": 0.0,
+      "failing_cols": [],
+      "pass": true
+    },
+    "perfect_predictor": {
+      "flagged": {},
+      "pass": true
+    },
+    "quarantined": []
+  }
+}

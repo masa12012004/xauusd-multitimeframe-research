@@ -1,0 +1,32 @@
+{
+  "phase": 3,
+  "timestamp": "2026-08-22T07:03:31.743885+00:00",
+  "status": "PASS",
+  "criteria": {
+    "vol_qlike_improvement": {
+      "value": 0.101,
+      "threshold": 0.1,
+      "pass": true
+    },
+    "positive_baseline_in_a_regime": {
+      "value": true,
+      "threshold": true,
+      "pass": true
+    },
+    "best_l1_beats_l0": {
+      "value": true,
+      "threshold": true,
+      "pass": true
+    }
+  },
+  "next_action": "PROCEED_TO_PHASE_4",
+  "artifacts": [
+    "results_phase3/vol_forecasts_D1.parquet",
+    "results_phase3/vol_forecasts_H4.parquet",
+    "results_phase3/vol_forecasts_H1.parquet",
+    "results_phase3/vol_forecasts_M30.parquet",
+    "results_phase3/vol_forecasts_M15.parquet",
+    "results_phase3/vol_forecasts_M5.parquet"
+  ],
+  "notes": "Vol forecast (HARQ-J) vs RW; L1 baselines regime-conditional. If no baseline is positive, \u00a79A P3: STOP \u2014 do not proceed to Phase 4."
+}

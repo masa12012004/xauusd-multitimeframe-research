@@ -1,0 +1,23 @@
+{
+  "phase": 2,
+  "timestamp": "2026-08-22T07:03:28.570031+00:00",
+  "status": "PASS",
+  "criteria": {
+    "kruskal_vol": {
+      "value": 0.0,
+      "threshold": 0.01,
+      "pass": true
+    },
+    "mean_duration": {
+      "value": 6.89,
+      "threshold": 5,
+      "pass": true
+    }
+  },
+  "next_action": "PROCEED_TO_PHASE_3",
+  "artifacts": [
+    "results_phase2/regime_labels_D1.parquet",
+    "results_phase2/regime_labels_H4.parquet"
+  ],
+  "notes": "HMM regimes on D1/H4. Vol-tercile baseline always available as fallback."
+}

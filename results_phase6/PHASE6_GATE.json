@@ -1,0 +1,43 @@
+{
+  "phase": 6,
+  "timestamp": "2026-08-22T07:44:08.696664+00:00",
+  "status": "FAIL",
+  "criteria": {
+    "deflated_sharpe": {
+      "value": 0.024,
+      "threshold": 1.0,
+      "pass": false
+    },
+    "min_trades": {
+      "value": 90,
+      "threshold": 30,
+      "pass": true
+    },
+    "maxdd_p95": {
+      "value": 0.7235,
+      "threshold": 0.15,
+      "pass": false
+    },
+    "calmar": {
+      "value": 0.226,
+      "threshold": 0.8,
+      "pass": false
+    },
+    "cost_pct": {
+      "value": 0.002,
+      "threshold": 0.4,
+      "pass": true
+    },
+    "positive_wf_windows": {
+      "value": 0.5,
+      "threshold": 0.7,
+      "pass": false
+    }
+  },
+  "next_action": "HALT_AND_DIAGNOSE",
+  "artifacts": [
+    "results_phase6/tearsheet.html",
+    "results_phase6/trades.csv"
+  ],
+  "notes": "Graded on the validation segment. Each split backtested independently from $5,000. Sharpe>3 => a bug (check intrabar fill, same-bar exec, label leakage, cross-phase fitting, swap). MaxDD to plan for is the 95th-pct MC value."
+}

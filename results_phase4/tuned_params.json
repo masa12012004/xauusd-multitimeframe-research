@@ -1,0 +1,72 @@
+{
+  "D1": {
+    "horizon_bars": 2,
+    "horizon_mult": 0.5,
+    "k_upper": 1.0,
+    "k_lower": 1.0,
+    "gbm": {
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "min_child_samples": 50
+    },
+    "inner_train_sharpe": 0.04429276557224923,
+    "inner_train_trades": 53,
+    "selected_on": "train segment, inner purged CV"
+  },
+  "H4": {
+    "horizon_bars": 24,
+    "horizon_mult": 2.0,
+    "k_upper": 2.0,
+    "k_lower": 1.5,
+    "gbm": {
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_samples": 50
+    },
+    "inner_train_sharpe": 1.1441369952501381,
+    "inner_train_trades": 46,
+    "selected_on": "train segment, inner purged CV"
+  },
+  "H1": {
+    "horizon_bars": 96,
+    "horizon_mult": 4.0,
+    "k_upper": 3.0,
+    "k_lower": 1.5,
+    "gbm": {
+      "max_depth": 5,
+      "learning_rate": 0.1,
+      "min_child_samples": 50
+    },
+    "inner_train_sharpe": 0.4967301334366412,
+    "inner_train_trades": 58,
+    "selected_on": "train segment, inner purged CV"
+  },
+  "M15": {
+    "horizon_bars": 192,
+    "horizon_mult": 4.0,
+    "k_upper": 1.0,
+    "k_lower": 2.0,
+    "gbm": {
+      "max_depth": 6,
+      "learning_rate": 0.02,
+      "min_child_samples": 50
+    },
+    "inner_train_sharpe": 0.7926669220745759,
+    "inner_train_trades": 352,
+    "selected_on": "train segment, inner purged CV"
+  },
+  "M5": {
+    "horizon_bars": 120,
+    "horizon_mult": 2.0,
+    "k_upper": 2.0,
+    "k_lower": 1.5,
+    "gbm": {
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "min_child_samples": 50
+    },
+    "inner_train_sharpe": 0.3749091497688012,
+    "inner_train_trades": 688,
+    "selected_on": "train segment, inner purged CV"
+  }
+}

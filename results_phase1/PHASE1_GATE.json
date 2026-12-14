@@ -1,0 +1,32 @@
+{
+  "phase": 1,
+  "timestamp": "2026-08-22T07:03:18.873768+00:00",
+  "status": "PASS",
+  "criteria": {
+    "true_leak_failures": {
+      "value": 0,
+      "threshold": 0,
+      "pass": true
+    },
+    "timeframes_built": {
+      "value": 6,
+      "threshold": 1,
+      "pass": true
+    },
+    "quarantined_features": {
+      "value": 17,
+      "threshold": 999,
+      "pass": true
+    }
+  },
+  "next_action": "PROCEED_TO_PHASE_2",
+  "artifacts": [
+    "results_phase1/features_D1.parquet",
+    "results_phase1/features_H4.parquet",
+    "results_phase1/features_H1.parquet",
+    "results_phase1/features_M30.parquet",
+    "results_phase1/features_M15.parquet",
+    "results_phase1/features_M5.parquet"
+  ],
+  "notes": "Signal TFs featurized: ['D1', 'H4', 'H1', 'M30', 'M15', 'M5']"
+}

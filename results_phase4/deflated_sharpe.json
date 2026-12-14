@@ -1,0 +1,80 @@
+{
+  "D1": {
+    "sharpe_oos": 0.288,
+    "deflated_sharpe": 0.0,
+    "pbo": 0.0,
+    "cpcv_paths": 27,
+    "cpcv_sharpe_mean": 0.023,
+    "candidate_events": 510,
+    "trades_taken": 355,
+    "take_rate": 0.6961,
+    "meta_base_rate": 0.2059,
+    "baseline_sharpe_unfiltered": 0.126,
+    "meta_beats_baseline": true
+  },
+  "H4": {
+    "sharpe_oos": 0.043,
+    "deflated_sharpe": 0.0,
+    "pbo": 0.0,
+    "cpcv_paths": 27,
+    "cpcv_sharpe_mean": 0.083,
+    "candidate_events": 3182,
+    "trades_taken": 390,
+    "take_rate": 0.1226,
+    "meta_base_rate": 0.1276,
+    "baseline_sharpe_unfiltered": 0.043,
+    "meta_beats_baseline": false
+  },
+  "H1": {
+    "sharpe_oos": 0.098,
+    "deflated_sharpe": 0.0,
+    "pbo": 0.0,
+    "cpcv_paths": 27,
+    "cpcv_sharpe_mean": -0.013,
+    "candidate_events": 11701,
+    "trades_taken": 384,
+    "take_rate": 0.0328,
+    "meta_base_rate": 0.0932,
+    "baseline_sharpe_unfiltered": -0.088,
+    "meta_beats_baseline": true
+  },
+  "M30": {
+    "sharpe_oos": -0.056,
+    "deflated_sharpe": 0.0,
+    "pbo": 0.0,
+    "cpcv_paths": 27,
+    "cpcv_sharpe_mean": -0.003,
+    "candidate_events": 23583,
+    "trades_taken": 1890,
+    "take_rate": 0.0801,
+    "meta_base_rate": 0.1126,
+    "baseline_sharpe_unfiltered": -0.066,
+    "meta_beats_baseline": true
+  },
+  "M15": {
+    "sharpe_oos": 0.146,
+    "deflated_sharpe": 0.0,
+    "pbo": 0.0,
+    "cpcv_paths": 27,
+    "cpcv_sharpe_mean": 0.008,
+    "candidate_events": 47611,
+    "trades_taken": 906,
+    "take_rate": 0.019,
+    "meta_base_rate": 0.2368,
+    "baseline_sharpe_unfiltered": 0.268,
+    "meta_beats_baseline": false
+  },
+  "M5": {
+    "sharpe_oos": 0.164,
+    "deflated_sharpe": 0.0,
+    "pbo": 0.0,
+    "cpcv_paths": 27,
+    "cpcv_sharpe_mean": 0.005,
+    "candidate_events": 154442,
+    "trades_taken": 3025,
+    "take_rate": 0.0196,
+    "meta_base_rate": 0.1305,
+    "baseline_sharpe_unfiltered": -0.358,
+    "meta_beats_baseline": true
+  }
+}

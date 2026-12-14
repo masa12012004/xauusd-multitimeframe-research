@@ -1,0 +1,33 @@
+{
+  "phase": 0,
+  "timestamp": "2026-08-22T05:29:47.378561+00:00",
+  "status": "PASS",
+  "criteria": {
+    "coverage_h1_plus": {
+      "value": 0.9854,
+      "threshold": 0.96,
+      "pass": true
+    },
+    "cross_tf_reconcile": {
+      "value": 0.0,
+      "threshold": 0.001,
+      "pass": true
+    },
+    "unexplained_gap_frac": {
+      "value": 0.00107,
+      "threshold": 0.005,
+      "pass": true
+    },
+    "signal_timeframes_exist": {
+      "value": 6,
+      "threshold": 1,
+      "pass": true
+    }
+  },
+  "next_action": "PROCEED_TO_PHASE_1",
+  "artifacts": [
+    "results_phase0/clean",
+    "results_phase0/viability_screen.json"
+  ],
+  "notes": "Signal TFs: ['D1', 'H4', 'H1', 'M30', 'M15', 'M5']. Spread measured=8.0c. Bars close-labeled (MT5 open-labeled input shifted +1 bar)."
+}

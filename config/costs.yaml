@@ -1,6 +1,4 @@
-# Illustrative defaults only; recalibrate for your instrument and broker.
-# Phase 0 can overwrite these values using local instrument/tick observations.
-measured: false
+measured: true
 instrument:
   point: 0.01
   digits: 2
@@ -9,14 +7,42 @@ instrument:
   volume_min: 0.01
   volume_step: 0.01
   volume_max: 100.0
-  swap_long: 0.0
-  swap_short: 0.0
+  swap_long: -57.67
+  swap_short: 42.15
   swap_rollover3days: 3
 spread_cents:
   fallback_median: 20.0
   fallback_event: 120.0
-  by_hour: {}
-  by_dow: {}
+  by_hour:
+    1: 10.0
+    2: 8.0
+    3: 8.0
+    4: 8.0
+    5: 8.0
+    6: 8.0
+    7: 8.0
+    8: 8.0
+    9: 8.0
+    10: 8.0
+    11: 8.0
+    12: 8.0
+    13: 8.0
+    14: 8.0
+    15: 8.0
+    16: 8.0
+    17: 8.0
+    18: 8.0
+    19: 8.0
+    20: 8.0
+    21: 8.0
+    22: 8.0
+    23: 10.0
+  by_dow:
+    0: 8.0
+    1: 8.0
+    2: 8.0
+    3: 8.0
+    4: 8.0
 commission:
   per_lot_round_trip_usd: 7.0
 slippage_cents:
@@ -26,3 +52,4 @@ slippage_cents:
   event_p95: 120.0
 round_trip_cost_cents:
   fallback: 30.0
+  measured: 14.0

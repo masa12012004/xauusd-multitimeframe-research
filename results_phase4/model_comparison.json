@@ -1,0 +1,50 @@
+{
+  "D1": {
+    "primary": "vol_scaled_momentum(side)",
+    "secondary": "GBM[lightgbm]",
+    "dl_models": "enabled",
+    "final_weights": {
+      "gbm_meta": 1.0
+    }
+  },
+  "H4": {
+    "primary": "vol_scaled_momentum(side)",
+    "secondary": "GBM[lightgbm]",
+    "dl_models": "enabled",
+    "final_weights": {
+      "gbm_meta": 1.0
+    }
+  },
+  "H1": {
+    "primary": "vol_scaled_momentum(side)",
+    "secondary": "GBM[lightgbm]",
+    "dl_models": "enabled",
+    "final_weights": {
+      "gbm_meta": 1.0
+    }
+  },
+  "M30": {
+    "primary": "vol_scaled_momentum(side)",
+    "secondary": "GBM[lightgbm]",
+    "dl_models": "enabled",
+    "final_weights": {
+      "gbm_meta": 1.0
+    }
+  },
+  "M15": {
+    "primary": "vol_scaled_momentum(side)",
+    "secondary": "GBM[lightgbm]",
+    "dl_models": "enabled",
+    "final_weights": {
+      "gbm_meta": 1.0
+    }
+  },
+  "M5": {
+    "primary": "vol_scaled_momentum(side)",
+    "secondary": "GBM[lightgbm]",
+    "dl_models": "enabled",
+    "final_weights": {
+      "gbm_meta": 1.0
+    }
+  }
+}

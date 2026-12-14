@@ -1,0 +1,44 @@
+{
+  "phase": 4,
+  "timestamp": "2026-08-22T07:43:58.414368+00:00",
+  "status": "FAIL",
+  "criteria": {
+    "oos_deflated_sharpe": {
+      "value": 0.0,
+      "threshold": 0.8,
+      "pass": false
+    },
+    "min_trades": {
+      "value": 3025,
+      "threshold": 30,
+      "pass": true
+    },
+    "pbo": {
+      "value": 0.0,
+      "threshold": 0.35,
+      "pass": true,
+      "note": null
+    },
+    "calibration_ece": {
+      "value": 0.0137,
+      "threshold": 0.05,
+      "pass": true,
+      "note": null
+    },
+    "meta_beats_l1_primary": {
+      "value": true,
+      "threshold": true,
+      "pass": true
+    }
+  },
+  "next_action": "HALT_AND_DIAGNOSE",
+  "artifacts": [
+    "results_phase4/oos_predictions_D1.parquet",
+    "results_phase4/oos_predictions_H4.parquet",
+    "results_phase4/oos_predictions_H1.parquet",
+    "results_phase4/oos_predictions_M30.parquet",
+    "results_phase4/oos_predictions_M15.parquet",
+    "results_phase4/oos_predictions_M5.parquet"
+  ],
+  "notes": "Meta-labeling: primary=direction rule, secondary=GBM trade filter trained OOS via purged K-fold. DL set to zero weight if unavailable or not beating GBM (\u00a70.2). Trial ledger honestly incremented."
+}

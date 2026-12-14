@@ -1,0 +1,98 @@
+{
+  "D1": {
+    "window_bars": 5,
+    "qlike_har": 0.1542815118129853,
+    "qlike_rw": 0.1472285437044023,
+    "qlike_improvement": -0.04790489623223859,
+    "mse_improvement": -0.019768190241736153,
+    "mz": {
+      "intercept": -0.025615651269197032,
+      "slope": 2.5526278525472503,
+      "n": 458
+    },
+    "n_eval": 458,
+    "numerically_valid": true,
+    "rv_floor": 0.00574228672874017,
+    "zero_rv_bars": 0
+  },
+  "H4": {
+    "window_bars": 6,
+    "qlike_har": 0.14754660314690723,
+    "qlike_rw": 0.1641144502042823,
+    "qlike_improvement": 0.10095300588554,
+    "mse_improvement": -0.14297251292454577,
+    "mz": {
+      "intercept": -0.01419701529681514,
+      "slope": 2.8692849456213367,
+      "n": 2775
+    },
+    "n_eval": 2775,
+    "numerically_valid": true,
+    "rv_floor": 0.0020867713519845668,
+    "zero_rv_bars": 0
+  },
+  "H1": {
+    "window_bars": 12,
+    "qlike_har": 0.1449892731391384,
+    "qlike_rw": 0.14554941968997673,
+    "qlike_improvement": 0.003848497314736496,
+    "mse_improvement": -0.17491339041599918,
+    "mz": {
+      "intercept": -0.009993287126943853,
+      "slope": 2.862023526520029,
+      "n": 10617
+    },
+    "n_eval": 10617,
+    "numerically_valid": true,
+    "rv_floor": 0.0017513660724252705,
+    "zero_rv_bars": 0
+  },
+  "M30": {
+    "window_bars": 16,
+    "qlike_har": 0.17652847714974285,
+    "qlike_rw": 0.131537973505727,
+    "qlike_improvement": -0.3420343376512261,
+    "mse_improvement": -0.32583810338966707,
+    "mz": {
+      "intercept": -0.009710153204863573,
+      "slope": 3.331049909933989,
+      "n": 21244
+    },
+    "n_eval": 21244,
+    "numerically_valid": true,
+    "rv_floor": 0.001424532551568416,
+    "zero_rv_bars": 0
+  },
+  "M15": {
+    "window_bars": 24,
+    "qlike_har": 0.19297620628267254,
+    "qlike_rw": 0.12172032019931571,
+    "qlike_improvement": -0.5854066598467379,
+    "mse_improvement": -0.49168206587987645,
+    "mz": {
+      "intercept": -0.005958598391476451,
+      "slope": 2.8207822946310177,
+      "n": 42482
+    },
+    "n_eval": 42482,
+    "numerically_valid": true,
+    "rv_floor": 0.0013020269209746327,
+    "zero_rv_bars": 0
+  },
+  "M5": {
+    "window_bars": 36,
+    "qlike_har": 0.12287258459228642,
+    "qlike_rw": 0.11549475367973817,
+    "qlike_improvement": -0.06388022552960843,
+    "mse_improvement": -0.18396082990447934,
+    "mz": {
+      "intercept": -0.0021955680223179393,
+      "slope": 1.9254732451222332,
+      "n": 127522
+    },
+    "n_eval": 127522,
+    "numerically_valid": true,
+    "rv_floor": 0.000840463616879931,
+    "zero_rv_bars": 0
+  }
+}

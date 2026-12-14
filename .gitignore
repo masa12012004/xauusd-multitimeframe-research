@@ -25,3 +25,16 @@ config/events.csv
 *.pth
 *.joblib
 *.log
+
+# Committed research output — gate files, phase reports, tearsheet, trial ledger.
+!results_phase0/**
+!results_phase1/**
+!results_phase2/**
+!results_phase3/**
+!results_phase4/**
+!results_phase6/**
+!config/trial_ledger.json
+# Still excluded: feature/forecast/prediction parquets and raw market data.
+results_phase*/*.parquet
+results_phase0/raw/
+results_phase0/clean/
